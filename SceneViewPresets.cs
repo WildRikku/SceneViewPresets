@@ -1,3 +1,5 @@
+// Created by WildRikku for Unity 2022
+// based on a script by Bunny83 https://discussions.unity.com/u/Bunny83
 // TODO: Save Gizmo settings, too
 using System;
 using System.Collections.Generic;
